@@ -6,4 +6,4 @@ In order to diagnose server initialization and [[non-parsing|Debugging parser er
 
 The server can be initialized for a given root directory in debug mode using the command below (if you installed [FORTRAN Language Server](https://github.com/hansec/fortran-language-server) using `pip`).
 
-    fortls --debug_rootpath=/path/to/source_file.f90
+    fortls --debug_rootpath=/path/to/root/dir
