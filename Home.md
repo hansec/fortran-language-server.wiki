@@ -1,4 +1,4 @@
-Welcome to the fortran-language-server wiki!
+[[Using forts with vim|Using forts with vim]]
 
 [[Debugging parser errors|Debugging parser errors]]
 
